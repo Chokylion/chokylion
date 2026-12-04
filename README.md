@@ -31,6 +31,7 @@ Below are the tools I built for work, then the things I built for fun. Work that
   <a href="https://github.com/Chokylion/popcat-event"><img src="./assets/cards/popcat.jpg" width="49%" alt="Pop-Cat Halloween: tap game for an ADI KAIZEN event"/></a>
   <a href="https://chokylion.github.io/Wafer-Probe-Random/"><img src="./assets/cards/wafer-probe-random.jpg" width="49%" alt="Wafer Probe Random: random-pick machine for wafer probe sampling"/></a>
   <a href="https://chokylion.github.io/imi-workstation-video/"><img src="./assets/cards/imi-workstation.jpg" width="49%" alt="IMI Workstation 3D: 3D explainer made from a PowerPoint spec using only AI tools"/></a>
+  <a href="https://kaizen-cny-games.vercel.app/"><img src="./assets/cards/kaizen-cny.jpg" width="49%" alt="Kaizen CNY Party Games: big-screen party games for a 60-person KAIZEN event, phones join by QR"/></a>
 </p>
 
 ## Things I built for fun

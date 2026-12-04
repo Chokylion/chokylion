@@ -43,6 +43,9 @@ export const PROJECTS = [
   { id: 'imi-workstation', sec: 'work', title: 'IMI Workstation 3D', kind: 'watch', image: join(homedir(), 'imi-workstation-video', 'poster-v2.jpg'), url: 'chokylion.github.io/imi-workstation-video',
     line: 'A 111-second 3D explainer of an inspection workstation, made from a PowerPoint spec using only AI tools.',
     tags: ['Claude Code', '3D'] },
+  { id: 'kaizen-cny', sec: 'work', title: 'Kaizen CNY Party Games', kind: 'live', shot: 'kaizen-yield', url: 'kaizen-cny-games.vercel.app',
+    line: 'Big-screen party games for a 60-person KAIZEN event. Phones scan a QR and play in random teams, no app, no login.',
+    tags: ['WebRTC', 'Canvas'] },
   // things I built for fun
   { id: 'pure-strike', sec: 'fun', title: 'Pure Strike', kind: 'live', shot: 'pure-strike', url: 'pure-strike.vercel.app',
     line: 'First-person 3D golf in the browser, with online rooms for up to 6 friends.',

@@ -16,6 +16,8 @@ const PAGES = {
   'claude-racer': 'https://chokylion.github.io/claude-racer/',
   ensense: 'https://chokylion.github.io/ensense/',
   'stadium-seatview': 'https://chokylion.github.io/stadium-seatview/',
+  // clean=1: arena only, no Thai text; pause freezes the round at second 75
+  'kaizen-yield': 'https://kaizen-cny-games.vercel.app/4-firecracker-yield.html?t=75&clean=1&pause=1',
   popcat: pathToFileURL(join(homedir(), 'Desktop', 'popcat-event', 'index.html')).href,
 };
 
